@@ -21,7 +21,7 @@ https://customs.chinaport.gov.cn/ceb2grab/grab/realTimeDataUpload
 =============================
 # 部署：
 ###  1、将 轮询服务 部署到和usbkey在一起的win服务器上。
-（怎么弄？在插usbkey的win服务器上，部署一个web服务，可以直接安装phpstudy，然后把**`轮询服务`**目录里文件的复制到phpstudy的www目录下，然后打开浏览器，
+（怎么弄？在插usbkey的win服务器上，部署一个web服务，可以直接安装phpstudy，然后把【轮询服务】目录里文件的复制到【phpstudy】的www目录下，然后打开浏览器，
 访问
 http://127.0.0.1/
 可以看到3个输入框就对了，就这样一直开着，不要关）
