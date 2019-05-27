@@ -1,14 +1,14 @@
 # 工作流程：
-###  1、海关请求我们的 网站服务器179服务地址
+###  1、【网站服务器】海关请求我们的 网站服务器179服务地址
 http://***/delcare-platDataOpen.html
 
 写入待加签报文到 data/in/文件名.txt
 增加.lock锁文件
 
-###  2、轮询服务器 轮询
+###  2、【轮询服务器】 轮询
 http://***/delcare-getChouchTastList.html
 
-###  3、js加签完成后，ajax请求 网站服务器的请求海关的服务
+###  3、【轮询服务器】 js加签完成后，ajax请求 网站服务器的请求海关的服务
 http://***/delcare-uploadSignValue.html
 
 （
